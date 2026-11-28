@@ -1,21 +1,21 @@
 # dotfiles
 
-Konfigurasi dotfiles pribadi untuk lingkungan Linux — mencakup **zsh (zinit)**, **tmux**, **starship**, **ghostty**, dan **pipewire**.
+Personal Linux dotfiles covering **zsh (zinit)**, **tmux**, **starship**, **ghostty**, and **pipewire**.
 
-## Isi
+## Contents
 
-| Komponen | Path | Deskripsi |
+| Component | Path | Description |
 |---|---|---|
-| zsh | `zsh/.zshrc`, `.zshrc` | Plugin manager zinit: syntax-highlighting, autosuggestions, fzf-tab, zsh-vi-mode, git/sudo plugin |
-| tmux | `tmux/.config/tmux/tmux.conf` | Plugin: sensible, vim-navigator, yank, catppuccin theme, prefix `C-s`, vi-mode |
-| starship | `starship.toml`, `starship/.config/starship.toml` | Prompt cross-shell |
-| ghostty | `ghostty/.config/ghostty/config` | Konfigurasi terminal Ghostty |
-| pipewire | `pipewire/.config/pipewire/pipewire-pulse.conf` | Konfigurasi audio pipewire-pulse |
+| zsh | `zsh/.zshrc`, `.zshrc` | zinit plugin manager: syntax highlighting, autosuggestions, fzf-tab, zsh-vi-mode, git/sudo plugins |
+| tmux | `tmux/.config/tmux/tmux.conf` | Plugins: sensible, vim-navigator, yank, catppuccin theme, prefix `C-s`, vi mode |
+| starship | `starship.toml`, `starship/.config/starship.toml` | Cross-shell prompt |
+| ghostty | `ghostty/.config/ghostty/config` | Ghostty terminal configuration |
+| pipewire | `pipewire/.config/pipewire/pipewire-pulse.conf` | pipewire-pulse audio configuration |
 | motd | `motd.zsh` | Message of the day |
 
-## Instalasi
+## Installation
 
-Clone dan symlink manual (tidak ada installer otomatis):
+Clone and symlink manually (there is no automated installer):
 
 ```bash
 git clone https://github.com/maybeenang/dotfiles.git ~/dotfiles
@@ -26,15 +26,15 @@ ln -s ~/dotfiles/ghostty/.config/ghostty ~/.config/ghostty
 ln -s ~/dotfiles/pipewire/.config/pipewire ~/.config/pipewire
 ```
 
-zinit akan meng-clone dirinya sendiri saat zsh pertama kali dijalankan.
+zinit clones itself the first time zsh starts.
 
-## Tombol Penting (tmux)
+## Key tmux Bindings
 
 - Prefix: `C-s`
 - Reload config: `prefix + r`
-- Navigasi pane: `prefix + h/j/k/l` (vi-mode)
-- Resize pane: `M-Left` / `M-Right`
+- Pane navigation: `prefix + h/j/k/l` (vi mode)
+- Pane resize: `M-Left` / `M-Right`
 
-## Lisensi
+## License
 
-Tidak ada lisensi yang dideklarasikan — konfigurasi pribadi, gunakan dengan bebas sebagai referensi.
+No license declared. Personal configuration, feel free to use it as a reference.
